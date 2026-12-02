@@ -1,4 +1,12 @@
 # acts_as_trackable Changelog
+## Version: 0.4.12
+  ### Patch
+    - `activerecord` and `sqlite3` are development and test dependencies only. The gemspec declares no Rails dependency, and no gem code changed in this release.
+    - The test suite now runs against Rails 8.1.4.1, the version zenhr runs.
+  #### Resolves CVE-2026-126080 (ActiveSupport) by updating activerecord, activemodel and activesupport to 8.1.4.1:
+      - CVE-2026-126080
+  #### Resolves CVE-2026-128084 (sqlite3) by updating to 2.10.2:
+      - CVE-2026-128084
 ## Version: 0.4.11
   ### Patch
     - `sqlite3` is a test-only dependency and is not a runtime dependency of this gem. No gem code changed in this release.
